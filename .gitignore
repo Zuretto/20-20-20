@@ -1,0 +1,10 @@
+# Build output (also holds the bundled 20-20-20.app)
+/target
+
+# macOS
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+.vscode/

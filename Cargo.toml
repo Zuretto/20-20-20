@@ -1,0 +1,23 @@
+[package]
+name = "twenty-twenty-twenty"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "macOS menu bar reminder for the 20-20-20 eye rule, skipped when the camera sees you are away"
+publish = false
+
+[dependencies]
+anyhow = "1"
+block2 = "0.6"
+chrono = "0.4"
+clap = { version = "4", features = ["derive"] }
+dispatch2 = "0.3"
+notify-rust = "4"
+objc2 = "0.6"
+objc2-app-kit = "0.3"
+objc2-av-foundation = "0.3"
+objc2-core-media = "0.3"
+objc2-foundation = "0.3"
+objc2-service-management = "0.3"
+objc2-user-notifications = "0.3"
+objc2-vision = "0.3"
